@@ -1,6 +1,6 @@
 # Developer Portfolio
 
-Personal developer portfolio & project showcase — **[https://meiweif.github.io](https://meiweif.github.io)**
+Personal developer portfolio & project showcase — **[https://meiweif.github.io/](https://meiweif.github.io/)**
 
 ### Featured Projects
 - **[KickMod](https://github.com)** — Live moderation & chat analytics suite for Kick.com
